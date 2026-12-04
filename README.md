@@ -9,7 +9,7 @@ Un sistema operativo desktop leggero, fluido e curato in ogni dettaglio. Animazi
 Si installa accanto a Windows, esegue i programmi Windows e mantiene il sistema aggiornato automaticamente.
 
 <p align="center">
-**[⬇ Scarica aeroOS](https://aeroos.aerotext.io/iso/latest)** · **[Sito ufficiale](https://aerotext.io)** · **[Guida all'installazione](#installazione)**
+**[⬇ Scarica aeroOS] (https://aeroos.aerotext.io/iso/latest)** · **[Sito App di sistema] (https://aerotext.io)** · **[Guida all'installazione] (#installazione)**
 </p>
 
 Indice
